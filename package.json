@@ -2,7 +2,7 @@
   "name": "npm-utils",
   "version": "1.0.0",
   "private": true,
-  "description": "Monorepo for utility packages (cli, explorer, pinterest-img-crawler, random, whatsapp-selenium)",
+  "description": "Monorepo for utility packages (cli, explorer, pinterest-img-crawler, random, website-minifier, whatsapp-selenium)",
   "workspaces": [
     "packages/*"
   ],

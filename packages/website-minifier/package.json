@@ -1,0 +1,18 @@
+{
+  "name": "website-minifier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js website asset minifier utility",
+  "main": "main.js",
+  "author": "Rishab Manocha",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrishab/npm-utils.git",
+    "directory": "packages/website-minifier"
+  },
+  "bugs": {
+    "url": "https://github.com/mrishab/npm-utils/issues"
+  },
+  "homepage": "https://github.com/mrishab/npm-utils/tree/master/packages/website-minifier"
+}
