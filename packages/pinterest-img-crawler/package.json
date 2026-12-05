@@ -1,0 +1,17 @@
+{
+  "name": "pinterest-img-crawler",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pinterest image crawler utility (Python)",
+  "author": "Rishab Manocha",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrishab/npm-utils.git",
+    "directory": "packages/pinterest-img-crawler"
+  },
+  "bugs": {
+    "url": "https://github.com/mrishab/npm-utils/issues"
+  },
+  "homepage": "https://github.com/mrishab/npm-utils/tree/master/packages/pinterest-img-crawler#readme"
+}
