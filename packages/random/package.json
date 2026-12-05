@@ -1,0 +1,27 @@
+{
+  "name": "random",
+  "version": "1.0.0",
+  "description": "Random class to generate random number",
+  "publishConfig": {
+    "registry": "http://anton:8081/repository/npm-private/"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "jasmine"
+  },
+  "author": "Rishab Manocha",
+  "license": "ISC",
+  "devDependencies": {
+    "jasmine": "^3.5.0"
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrishab/npm-utils.git",
+    "directory": "packages/random"
+  },
+  "bugs": {
+    "url": "https://github.com/mrishab/npm-utils/issues"
+  },
+  "homepage": "https://github.com/mrishab/npm-utils/tree/master/packages/random#readme"
+}

@@ -1,39 +1,26 @@
 {
-  "name": "whatsapp-selenium",
+  "name": "npm-utils",
   "version": "1.0.0",
-  "description": "Selenium wrapper for Whatsapp Web UI.",
-  "main": "index.js",
-  "peerDependencies": {
-    "selenium-webdriver": "^4.0.0-alpha.1"
-  },
-  "files": [
-    "src/"
+  "private": true,
+  "description": "Monorepo for npm utility packages (explorer, random, whatsapp-selenium)",
+  "workspaces": [
+    "packages/*"
   ],
-  "publishConfig": {
-    "registry": "http://anton:8081/repository/npm-private/"
+  "scripts": {
+    "test": "turbo run test"
   },
   "devDependencies": {
-    "jasmine": "^3.5.0"
+    "turbo": "^2.3.0"
   },
-  "scripts": {
-    "test": "jasmine"
-  },
+  "packageManager": "npm@10.9.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mrishab/Whatsapp-Selenium.git"
+    "url": "git+https://github.com/mrishab/npm-utils.git"
   },
-  "keywords": [
-    "whatsapp",
-    "selenium",
-    "whatsapp-api"
-  ],
-  "author": "Rishab Manocha",
-  "license": "ISC",
   "bugs": {
-    "url": "https://github.com/mrishab/Whatsapp-Selenium/issues"
+    "url": "https://github.com/mrishab/npm-utils/issues"
   },
-  "homepage": "https://github.com/mrishab/Whatsapp-Selenium#readme",
-  "dependencies": {
-    "selenium-webdriver": "^4.0.0-alpha.5"
-  }
+  "homepage": "https://github.com/mrishab/npm-utils#readme",
+  "author": "Rishab Manocha",
+  "license": "ISC"
 }

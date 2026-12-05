@@ -1,5 +1,6 @@
 node_modules/
 .vscode/
+.turbo/
 lib/
 package-lock.json
 *.log

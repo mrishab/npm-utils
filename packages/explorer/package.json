@@ -1,0 +1,27 @@
+{
+  "name": "explorer",
+  "version": "1.0.0",
+  "description": "Represents an OS explorer and wraps common operations performed on a directory",
+  "publishConfig": {
+    "registry": "http://anton:8081/repository/npm-private/"
+  },
+  "main": "index.js",
+  "scripts": {
+    "test": "jasmine"
+  },
+  "author": "Rishab Manocha",
+  "license": "ISC",
+  "devDependencies": {
+    "jasmine": "^3.5.0"
+  },
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrishab/npm-utils.git",
+    "directory": "packages/explorer"
+  },
+  "bugs": {
+    "url": "https://github.com/mrishab/npm-utils/issues"
+  },
+  "homepage": "https://github.com/mrishab/npm-utils/tree/master/packages/explorer#readme"
+}
